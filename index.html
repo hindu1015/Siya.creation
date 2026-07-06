@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝚂𝚒𝚢𝚊 𝙲𝚛𝚎𝚊𝚝𝚒𝚘𝚗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="announcement">
+            <div class="shell announcement-inner">
+                <span>Handmade jewelry, festive accessories, and custom gifting</span>
+                <a href="#contact">Custom order on WhatsApp</a>
+            </div>
+        </div>
+        <div class="shell nav">
+            <div class="brand">
+                <div class="brand-mark">V</div>
+                <div class="brand-copy">
+                    <strong>𝚂𝚒𝚢𝚊 𝙲𝚛𝚎𝚊𝚝𝚒𝚘𝚗</strong>
+                    <small>Online Store</small>
+                </div>
+            </div>
+            <form class="market-search" onsubmit="event.preventDefault(); showProducts();">
+                <input id="search-input" type="search" placeholder="Search for bangles, necklaces, bridal sets..." oninput="showProducts()">
+                <button type="submit">Search</button>
+            </form>
+            <div class="nav-actions">
+                <button class="btn btn-soft" type="button" onclick="openLogin()">Login</button>
+                <button class="btn btn-primary" type="button" onclick="openCartPage()">
+                    Cart (<span id="cart-count">0</span>)
+                </button>
+            </div>
+        </div>
+        <nav class="shell market-tabs">
+            <a href="#shop">All Products</a>
+            <a href="#category-showcase">Categories</a>
+            <a href="#deals">Deals</a>
+            <a href="#about">Why Us</a>
+            <a href="#contact">Support</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="shell hero-layout">
+                <div class="hero-content">
+                    <div class="hero-copy">
+                        <div class="eyebrow">Marketplace Deals</div>
+                        <h1>Shop Handmade Jewelry<br>At Best Prices</h1>
+                        <p>
+                            Browse bangles, necklaces, bridal pieces, nath, accessories, and gift boxes with easy WhatsApp ordering, daily offers, and custom order support.
+                        </p>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="#shop">Shop Now</a>
+                            <a class="btn btn-ghost" href="#deals">View Deals</a>
+                        </div>
+                        <div class="hero-metrics">
+                            <div>
+                                <strong>70%</strong>
+                                <span>Festival Offers</span>
+                            </div>
+                            <div>
+                                <strong>18+</strong>
+                                <span>Products</span>
+                            </div>
+                            <div>
+                                <strong>COD</strong>
+                                <span>Available</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="sparkle-field" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="hero-image-card tall animate-float">
+                        <img src="images/Pushp Sari Mangalsutr.jpeg" alt="Luxury handmade jewelry">
+                    </div>
+                    <div class="hero-stack">
+                        <div class="hero-image-card animate-float" style="animation-delay: 0.4s">
+                            <img src="images/Moti Mala.jpeg" alt="Handcrafted jewelry set">
+                        </div>
+                        <div class="floating-note animate-bounce-in">
+                            <strong>Trusted Since 2020</strong>
+                            <p>Handcrafted with care and attention to every detail.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="deals" class="shell deal-zone">
+            <div class="deal-card">
+                <span>Deal of the day</span>
+                <strong>Bridal & Festive Picks</strong>
+                <p>Fresh handmade styles with WhatsApp checkout and custom packaging.</p>
+            </div>
+            <div class="deal-card accent">
+                <span>Starting from</span>
+                <strong>₹100</strong>
+                <p>Bangles, nath, and gifting options for every occasion.</p>
+            </div>
+            <div class="deal-card dark">
+                <span>Bulk orders</span>
+                <strong>Wedding Gifts</strong>
+                <p>Return gift boxes and hampers with personal assistance.</p>
+            </div>
+        </section>
+
+        <section class="shell feature-strip" aria-label="Shopping highlights">
+            <div class="feature-item reveal-up">
+                <span>01</span>
+                <strong>Artisan Finish</strong>
+                <p>Detailed handmade work for festive and daily styling.</p>
+            </div>
+            <div class="feature-item reveal-up">
+                <span>02</span>
+                <strong>Gift Ready</strong>
+                <p>Beautiful pieces for weddings, events, and return gifts.</p>
+            </div>
+            <div class="feature-item reveal-up">
+                <span>03</span>
+                <strong>Custom Orders</strong>
+                <p>Share your occasion and we help style the perfect set.</p>
+            </div>
+            <div class="feature-item reveal-up">
+                <span>04</span>
+                <strong>WhatsApp Checkout</strong>
+                <p>Quick ordering with product details sent directly to us.</p>
+            </div>
+        </section>
+
+        <section class="collections">
+            <div class="shell">
+                <div class="section-heading">
+                    <div>
+                        <h2>Shop By Category</h2>
+                        <p>Explore our handcrafted collection by style and occasion.</p>
+                    </div>
+                </div>
+                <div class="collection-grid" id="category-showcase"></div>
+            </div>
+        </section>
+
+        <section id="shop" class="shop">
+            <div class="shell">
+                <div class="section-heading">
+                    <div>
+                        <h2>Products For You</h2>
+                        <p>Marketplace-style shopping with filters, offers, ratings, and fast ordering.</p>
+                    </div>
+                </div>
+                <div class="shop-toolbar">
+                    <div>
+                        <strong id="product-count">0 products</strong>
+                        <span>Handmade collection</span>
+                    </div>
+                    <label>
+                        Sort
+                        <select id="sort-select" onchange="showProducts()">
+                            <option value="featured">Featured</option>
+                            <option value="low-high">Price: Low to High</option>
+                            <option value="high-low">Price: High to Low</option>
+                            <option value="discount">Best Discount</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="category-filters" id="category-filters"></div>
+                <div class="products" id="products"></div>
+            </div>
+        </section>
+
+        <section id="about" class="story">
+            <div class="shell">
+                <div class="section-heading">
+                    <div>
+                        <h2>About VP Handmade</h2>
+                        <p>Our commitment to quality and artistry sets us apart.</p>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="story-card">
+                        <h3>Artisan Crafted</h3>
+                        <p>Every piece is created by skilled artisans using traditional and contemporary techniques.</p>
+                    </div>
+                    <div class="story-card">
+                        <h3>Sustainable Materials</h3>
+                        <p>We use ethically sourced materials and thoughtful production practices.</p>
+                    </div>
+                    <div class="story-card">
+                        <h3>Perfect Gifting</h3>
+                        <p>Each purchase is styled to feel special and gift-ready for your loved ones.</p>
+                    </div>
+                    <div class="story-card">
+                        <h3>Quality Guaranteed</h3>
+                        <p>We stand behind our work with care, consistency, and customer-first service.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-panel" class="cart-panel" aria-hidden="true">
+        <div class="overlay" onclick="closeCart()"></div>
+        <div class="cart-content" id="cart-view"></div>
+    </div>
+
+    <div id="login-modal" class="login-modal" aria-hidden="true">
+        <div class="overlay" onclick="closeLogin()"></div>
+        <div class="modal-card">
+            <div class="modal-head">
+                <div>
+                    <h2>Account</h2>
+                    <p>Login or create a new account</p>
+                </div>
+                <button class="icon-btn" type="button" onclick="closeLogin()">X</button>
+            </div>
+            <div class="field">
+                <label for="email">Email Address</label>
+                <input id="email" type="email" placeholder="your@email.com">
+            </div>
+            <div class="field">
+                <label for="pass">Password</label>
+                <input id="pass" type="password" placeholder="Enter your password">
+            </div>
+            <div class="login-actions">
+                <button class="btn btn-primary btn-block" type="button" onclick="login()">Login</button>
+                <button class="btn btn-ghost btn-block" type="button" onclick="register()">Create Account</button>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="site-footer">
+        <div class="shell footer-grid">
+            <div>
+                <div class="brand footer-brand">
+                    <div class="brand-mark">V</div>
+                    <div class="brand-copy">
+                        <strong>𝚂𝚒𝚢𝚊 𝙲𝚛𝚎𝚊𝚝𝚒𝚘𝚗</strong>
+                        <small>Premium Jewelry</small>
+                    </div>
+                </div>
+                <p class="footer-text">Handcrafted jewelry, accessories, bridal pieces, and thoughtful gifting for your special days.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="#shop">Featured Collection</a>
+                <a href="#about">About Handmade Work</a>
+                <button class="footer-link-button" type="button" onclick="openCartPage()">View Shopping Bag</button>
+            </div>
+            <div>
+                <h3>Contact Us</h3>
+                <p class="footer-text">Message us on WhatsApp for custom orders and bulk bookings.</p>
+                <a class="btn btn-primary" href="https://api.whatsapp.com/send?phone=919503385085" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
